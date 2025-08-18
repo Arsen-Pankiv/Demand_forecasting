@@ -1,4 +1,4 @@
-# Demand_forecasting
+# Analysing  Gasoline Consumption Dynamics: Forecasting, Price Elasticity, and Revenue Strategies
 
 ## Introduction 
 
@@ -110,19 +110,19 @@ When comparing **model performance** using error metrics **(Table 6)**, **Log-Lo
 The **regression summary** of the **Log-Log Lag1** model **(Figure 11)** shows that price-related variables, including **current** and **lagged differenced log** prices, are **not statistically significant**. In contrast, **income** is a significant driver of **gas consumption** (p < 0.001). This reflects the economic reality that income strongly drives consumption, while price effects can be **delayed** or weak. The low **adjusted R-squared** and insignificant price coefficients likely reflect the **inelastic** nature of essential goods like gas. Because consumers cannot easily reduce consumption, demand remains relatively stable despite price fluctuations, weakening the observable immediate price effect and resulting in modest model explanatory power.
 
 <div align="center">
-  <img src="screenshots/image_13.png" alt="image_13" width="500" height="100" />
+  <img src="screenshots/image_13.png" alt="image_13" width="600" height="150" />
 </div>
 
 
 <div align="center">
-  <img src="screenshots/image_14.png" alt="image_14" width="500" height="50" />
+  <img src="screenshots/image_14.png" alt="image_14" width="600" height="100" />
 </div>
 
 A critical part of **model validation** involved diagnostic checks for **violations** of regression assumptions. Initially, **l_income** and **l_pop_sa** showed severe **multicollinearity** (VIFs > 95; correlation **0.994**) **(Figure 12)**. Removing **l_pop_sa** lowered VIFs to **1.1–1.4**, resolving the issue **(Figure 13)**. The **Breusch-Pagan test** (p = 0.336) indicated **no heteroscedasticity**, and the **Shapiro-Wilk test** (W = 0.987, p = 0.384) confirmed residuals are normally distributed. 
 
 
 <div align="center">
-  <img src="screenshots/image_15.png" alt="image_15" width="300" height="100" />
+  <img src="screenshots/image_15.png" alt="image_15" width="600" height="150" />
 </div>
 
 Moreover, it outperformed **2 challenger models** across key **accuracy metrics**, demonstrating superior predictive capability, as shown in **Figure 14**.
@@ -137,7 +137,7 @@ Overall, the **Log-Log Lag1** model, which captures **lagged behavioral price re
 
 
 <div align="center">
-  <img src="screenshots/image_17.png" alt="image_17" width="500" height="100" />
+  <img src="screenshots/image_17.png" alt="image_17" width="600" height="150" />
 </div>
 
 In this analysis, the immediate **price elasticity of gas consumption** is estimated at **-0.0021**, and **the lagged elasticity** at **-0.0007**, resulting in a total elasticity of **-0.0028**, as shown in **Figure 16**. These values confirm that gas consumption is highly price **inelastic**, meaning demand responds only **minimally** to price changes. This is consistent with the essential nature of gasoline consumers typically cannot reduce usage substantially in the short run, even when prices increase. 
@@ -160,7 +160,7 @@ The sensitivity analysis **(see Table 7)** confirms that **gas demand** is consi
 
 
 <div align="center">
-  <img src="screenshots/image_20.png" alt="image_20" width="500" height="80" />
+  <img src="screenshots/image_20.png" alt="image_20" width="550" height="120" />
 </div>
 
 
